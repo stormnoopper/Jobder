@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/feed/page": "app/feed/page.js",
+  "/employer/page": "app/employer/page.js",
+  "/status/page": "app/status/page.js",
+  "/profile/page": "app/profile/page.js"
+}
